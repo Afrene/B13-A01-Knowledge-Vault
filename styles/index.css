@@ -20,6 +20,16 @@
     border-radius: 4px;
     cursor:pointer;
 }
+.btn-transparent{
+    background: transparent; 
+    color:#FFFFFF;
+    font-size: 16px;
+    font-weight: 600;;
+    padding:12px 16px;
+    border:1px solid #FFFFFF;
+    border-radius: 4px;
+    cursor:pointer;
+}
 /* main style */
 header{
     background-color: #FFFFFF;
@@ -27,12 +37,13 @@ header{
     
 }
 nav{
-    width: 61%;
+    width: 66%;
     max-width: 1057px;
     /* border:1px solid  red; */
     margin:0px auto;
     display:flex;
     justify-content: space-between;
+    padding:24px;
 }
 nav img{
     width:139px;
@@ -50,3 +61,71 @@ nav .menu a{
     font-weight: 500;
     text-decoration: none;
 }
+#banner{
+   
+    /* border:1px solid red; */
+    background: url(../assets/hero-bg.png);
+    background-repeat: no-repeat;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+#banner .banner-content{
+    max-width: 1360px;
+    padding:70px 120px 134px;
+}
+#banner .circle-box{
+    width:229px;
+    height:35px;
+    padding:8px 12px;
+    background-color: #FFFFFF;
+    font-size: 16px;
+    color: #30BB68;
+    font-weight: 500;
+    border-radius: 1000px;
+    
+    
+}
+
+
+
+#banner .banner-content .white-text{
+    padding-top: 16px;
+    color:#FFFFFF;
+}
+#banner .banner-content .green-text{
+    
+    color:#30BB68;
+}
+#banner .banner-content p{
+    font-size: 18px;
+    color:#FFFFFF;
+    line-height: 24px;
+    padding-top: 16px;
+  
+}
+#banner .banner-content div{
+    display: flex;
+    gap:16px;
+    padding-top:32px;
+}
+#notes .notes-container{
+    width:66%;
+    max-width: 1057px;
+    margin:0px auto;
+}
+#notes .notes-container h2{
+  padding-top: 20px;
+  padding: 15px;
+}
+#notes .notes-container .circle{
+    width: 60px;
+    height:60px;
+    background-color: #F95555;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
