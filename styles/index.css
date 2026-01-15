@@ -37,13 +37,13 @@ header{
     
 }
 nav{
-    width: 66%;
-    max-width: 1057px;
+    width: 71%;
+    max-width: 1140px;
     /* border:1px solid  red; */
     margin:0px auto;
     display:flex;
     justify-content: space-between;
-    padding:24px;
+    padding:16px 60px;
 }
 nav img{
     width:139px;
@@ -69,11 +69,16 @@ nav .menu a{
     display:flex;
     justify-content: center;
     align-items: center;
+    padding:70px 120px 134px;
     
 }
 #banner .banner-content{
     max-width: 1360px;
-    padding:70px 120px 134px;
+    display:flex;
+    flex-direction:column;
+    /* justify-content: flex-start; */
+    align-items: center;
+    
 }
 #banner .circle-box{
     width:229px;
@@ -110,15 +115,64 @@ nav .menu a{
     gap:16px;
     padding-top:32px;
 }
-#notes .notes-container{
-    width:66%;
-    max-width: 1057px;
+/* NOTES SECTION */
+
+#notes {
+    width:71%;
+    max-width: 1140px;
     margin:0px auto;
+    
 }
-#notes .notes-container h2{
-  padding-top: 20px;
-  padding: 15px;
+#notes .notes-container{
+    display:flex;
+    flex-direction: column;
+    gap:24px;
 }
+#notes .notes-container .section-heading{
+    margin:0px auto;
+    text-align: center;
+}
+#notes .notes-container .section-heading h1{
+    font-size: 48px;
+    color:#001931;
+    font-weight: 800;
+    padding-top:16px;
+}
+#notes .notes-container .section-heading p{
+    font-size:16px;
+    color: #627382;
+}
+#notes .notes-container .notes-box{
+    display:flex;
+    gap:24px;
+    line-height: 20px;
+}
+.notes-box .notes-card{
+    padding:24px;
+    /* border:1px solid red; */
+    max-width: 352px;
+    border-radius: 8px;
+    display:flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap:16px;
+    box-shadow: 0px 0px 8px 0px #000000;
+   
+}
+.notes-box .notes-card h4{
+    font-size: 14px;
+    /* font-weight:600; */
+    color:#001931;
+}
+.notes-box .notes-card p{
+    font-size: 11px;
+    color: #627382;
+    line-height: 20px;
+    text-align: center;
+}
+
+
 #notes .notes-container .circle{
     width: 60px;
     height:60px;
@@ -128,4 +182,6 @@ nav .menu a{
     justify-content: center;
     align-items: center;
 }
+
+
 
